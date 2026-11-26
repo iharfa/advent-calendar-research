@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Fact-check of advent calendar supplier research, with better packaging and filler sources, Maldives import rules and calendar content ideas.">
+<style>*,*::before,*::after{box-sizing:border-box}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Advent Calendar Sourcing Review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+</head>
+<body>
+<style>
+/* Layout: one reading column, wide tables scroll in place; verdict chips carry the state */
+:root{
+  --bg:#f3f6f6; --surface:#ffffff; --fg:#14262b; --muted:#5a6d72; --line:#d6e0e1;
+  --accent:#0e6e74; --accent-soft:#dcefef; --ribbon:#b7791f;
+  --ok:#1f7a45; --ok-bg:#e1f3e8; --warn:#9a6200; --warn-bg:#fbefd6; --bad:#b0302b; --bad-bg:#fbe3e1; --info:#4a5a8a; --info-bg:#e6e9f5;
+  --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body:"Inter", "Segoe UI", system-ui, sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1a1c; --surface:#162528; --fg:#e3eeee; --muted:#9bb0b3; --line:#2a3d40;
+  --accent:#5cc4c8; --accent-soft:#183a3c; --ribbon:#e0a84a;
+  --ok:#6fd39a; --ok-bg:#163526; --warn:#f0c062; --warn-bg:#3a2d12; --bad:#ff8f87; --bad-bg:#3d1b19; --info:#a9b6e8; --info-bg:#232a45; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1a1c; --surface:#162528; --fg:#e3eeee; --muted:#9bb0b3; --line:#2a3d40;
+  --accent:#5cc4c8; --accent-soft:#183a3c; --ribbon:#e0a84a;
+  --ok:#6fd39a; --ok-bg:#163526; --warn:#f0c062; --warn-bg:#3a2d12; --bad:#ff8f87; --bad-bg:#3d1b19; --info:#a9b6e8; --info-bg:#232a45; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:15px/1.6 var(--body)}
+.wrap{max-width:1040px;margin:0 auto;padding-block:2.5rem 4rem;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.15;margin:0}
+h1{font-size:clamp(1.9rem,4.5vw,2.8rem);font-weight:700}
+h2{font-size:1.55rem;font-weight:700;margin-top:3rem;padding-top:1rem;border-top:2px solid var(--fg)}
+h3{font-size:1.1rem;font-weight:700;margin-top:1.8rem}
+p,li{max-width:70ch}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--ribbon);outline-offset:2px}
+.eyebrow{font:500 .75rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ribbon)}
+.lede{font-size:1.05rem;color:var(--muted);margin-top:.75rem}
+nav.toc{display:flex;flex-wrap:wrap;gap:.4rem .9rem;margin-top:1.5rem;font-size:.88rem}
+nav.toc a{text-decoration:none;border-bottom:1px solid var(--line)}
+.findings{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1rem;margin-top:1.5rem}
+.finding{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--c,var(--accent));padding:1rem 1.1rem;border-radius:6px;min-width:0}
+.finding b{display:block;font-family:var(--display);font-size:1.02rem;margin-bottom:.25rem}
+.finding p{margin:0;font-size:.92rem;color:var(--muted)}
+.tbl{overflow-x:auto;margin-top:1rem;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:.88rem;min-width:640px}
+th,td{text-align:left;vertical-align:top;padding:.55rem .7rem;border-bottom:1px solid var(--line)}
+th{font:600 .72rem var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);background:var(--accent-soft)}
+tr:last-child td{border-bottom:0}
+td.num{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip{display:inline-block;font:600 .7rem var(--mono);letter-spacing:.03em;padding:.15rem .45rem;border-radius:4px;white-space:nowrap}
+.ok{color:var(--ok);background:var(--ok-bg)} .warn{color:var(--warn);background:var(--warn-bg)} .bad{color:var(--bad);background:var(--bad-bg)} .info{color:var(--info);background:var(--info-bg)}
+.note{font-size:.85rem;color:var(--muted)}
+.callout{background:var(--accent-soft);border-radius:6px;padding:1rem 1.1rem;margin-top:1rem}
+.callout p{margin:.2rem 0}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1rem;margin-top:1rem}
+.plan{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;min-width:0}
+.plan h3{margin:0 0 .5rem;font-size:1rem}
+.plan ol{margin:0;padding-left:1.4rem;font-size:.86rem}
+.plan li::marker{font-family:var(--mono);color:var(--ribbon)}
+.months{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:.6rem;margin-top:1rem}
+.month{border-top:3px solid var(--ribbon);background:var(--surface);padding:.6rem .8rem;font-size:.86rem;min-width:0}
+.month b{font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
+ol.refs{font-size:.84rem;padding-left:1.4rem}
+ol.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+@media (prefers-reduced-motion:no-preference){a{transition:color .15s}}
+</style>
+
+<div class="wrap">
+<p class="eyebrow">Research check · 26 Nov 2026 · Maldives</p>
+<h1>Advent calendar sourcing review</h1>
+<p class="lede">A fact-check of the ChatGPT supplier and costing research, with better packaging and filler sources, Maldives import rules, and a content plan for each calendar. Every price below is indicative: confirm it on the live listing and get a written quote before ordering.</p>
+<nav class="toc" aria-label="Sections">
+<a href="#verdict">Verdict</a><a href="#money">Costs &amp; FX</a><a href="#packaging">Packaging</a><a href="#fillers">Fillers</a><a href="#compliance">Import rules</a><a href="#content">Calendar content</a><a href="#themes">New themes</a><a href="#year">2027 sales calendar</a><a href="#next">Next steps</a><a href="#refs">References</a>
+</nav>
+
+<h2 id="verdict">The verdict</h2>
+<div class="findings">
+<div class="finding" style="--c:var(--bad)"><b>The margins are overstated</b><p>The costing used MVR 15.40 per dollar, the official peg. Small importers usually pay MVR 20 to 22 on the parallel market. At MVR 20.50 the ~51% gross margin falls to about 32–37%.</p></div>
+<div class="finding" style="--c:var(--bad)"><b>Half the suppliers can't be confirmed</b><p>7 of the 12 named suppliers couldn't be found or don't match the claim, including BrandVaarta, the "contact first" pick. SourcingAI is a search tool, not a supplier.</p></div>
+<div class="finding" style="--c:var(--warn)"><b>Several filler prices are too low</b><p>Custom keychains, plush, tasbih, attar, bath salts, massage oil and plush hearts cost 2–10× the quoted figures at small MOQs.</p></div>
+<div class="finding" style="--c:var(--ok)"><b>The arithmetic itself is correct</b><p>Totals, MVR conversions, the investment calculator and the 500-unit launch plan all add up. One slip: the premium adult calendar is listed as 12 days where the other premiums are 24.</p></div>
+<div class="finding" style="--c:var(--ok)"><b>The strategy is sound</b><p>One universal 12-compartment box with themed sleeves, and Ramadan as a pre-order. Both cut capital and dead stock, so keep them.</p></div>
+<div class="finding" style="--c:var(--warn)"><b>Prices exclude 8% GST and duty</b><p>General GST is 8%. Import duty by item could not be confirmed and needs checking against the Customs HS tariff before pricing.</p></div>
+</div>
+
+<h2 id="money">What the costs look like at a realistic exchange rate</h2>
+<p>Standard 12-day editions (30-day for Ramadan), using the original USD costs unchanged. The last column is the price you'd need for a 50% margin at MVR 20.50. Retail prices still exclude 8% GST.</p>
+<div class="tbl"><table>
+<thead><tr><th>Theme</th><th>USD cost</th><th>MVR @ 15.40</th><th>MVR @ 20.50</th><th>Retail (orig.)</th><th>Margin @ 15.40</th><th>Margin @ 20.50</th><th>Price for 50% @ 20.50</th></tr></thead>
+<tbody>
+<tr><td>Graduation</td><td class="num">$15.50</td><td class="num">239</td><td class="num">318</td><td class="num">499</td><td class="num">52%</td><td class="num">36%</td><td class="num">≈ 636</td></tr>
+<tr><td>Birthday</td><td class="num">$14.50</td><td class="num">223</td><td class="num">297</td><td class="num">449</td><td class="num">50%</td><td class="num">34%</td><td class="num">≈ 595</td></tr>
+<tr><td>Anniversary</td><td class="num">$17.50</td><td class="num">270</td><td class="num">359</td><td class="num">549</td><td class="num">51%</td><td class="num">35%</td><td class="num">≈ 718</td></tr>
+<tr><td>Adult romance</td><td class="num">$18.50</td><td class="num">285</td><td class="num">379</td><td class="num">599</td><td class="num">52%</td><td class="num">37%</td><td class="num">≈ 759</td></tr>
+<tr><td>Ramadan (30-day)</td><td class="num">$28.00</td><td class="num">431</td><td class="num">574</td><td class="num">899</td><td class="num">52%</td><td class="num">36%</td><td class="num">≈ 1,148</td></tr>
+<tr><td>Valentine's</td><td class="num">$16.50</td><td class="num">254</td><td class="num">338</td><td class="num">499</td><td class="num">49%</td><td class="num">32%</td><td class="num">≈ 677</td></tr>
+</tbody></table></div>
+<div class="callout">
+<p><b>This is still optimistic.</b> Several filler prices in the original were too low (see Fillers), so real filler costs will likely be higher. Rigid boxes don't ship flat, so freight per unit will also be higher than the $2.50–6.00 "additional costs" allowance.</p>
+<p><b>What to do:</b> re-cost with real quotes at your actual bank or parallel rate. Either raise prices about 25–30% or cut filler spend. Cheap, high-value content like QR messages, coupons and photo cards helps (see Calendar content).</p>
+</div>
+
+<h2 id="packaging">Packaging suppliers</h2>
+<h3>Check of the original list</h3>
+<div class="tbl"><table>
+<thead><tr><th>Supplier</th><th>Claimed</th><th>Verdict</th><th>What we found</th></tr></thead>
+<tbody>
+<tr><td><a href="https://www.luckpackaging.com" target="_blank" rel="noopener">Luck Packaging</a> (Dongguan, CN)</td><td>7-day magnetic box $6.50; cardboard box $4.50; MOQ 500</td><td><span class="chip warn">PARTLY</span></td><td>Real factory. "7 Days Advent Calendar" at $6.50 and MOQ 500 shown on site. Magnetic closure and the $4.50 box were not seen.</td></tr>
+<tr><td>Qingdao Acme Packaging (CN)</td><td>24-day drawer box $4.50–6, MOQ 500</td><td><span class="chip bad">UNRELIABLE</span></td><td>No company site found. The only snippet showed $4.90–5.70 at MOQ 100, which contradicts the claim.</td></tr>
+<tr><td>SourcingAI (CN)</td><td>30-day box $4.50–6, MOQ 500</td><td><span class="chip bad">DROP</span></td><td>Not a supplier. It appears to be a sourcing tool or category label.</td></tr>
+<tr><td>Yanking Packaging (CN)</td><td>12/24-day luxury boxes</td><td><span class="chip bad">NOT FOUND</span></td><td>No search results for this company.</td></tr>
+<tr><td>Triya Gift (CN)</td><td>Ramadan &amp; drawer calendars</td><td><span class="chip bad">NOT FOUND</span></td><td>No results under this name.</td></tr>
+<tr><td>"Alibaba suppliers"</td><td>From MOQ 50</td><td><span class="chip warn">PARTLY</span></td><td>MOQ 50 exists for blank stock, but <a href="https://www.alibaba.com/product-introduction/Custom-Biodegradable-Advent-Calendar-Christmas-Cosmetic_1601237683798.html" target="_blank" rel="noopener">custom logo or print usually needs 500</a>.</td></tr>
+<tr><td>BrandVaarta (IN)</td><td>Rigid compartment boxes, MOQ 50</td><td><span class="chip bad">NOT FOUND</span></td><td>No matching company found, though the original ranked it #1 to contact.</td></tr>
+<tr><td>Tagsen (IN)</td><td>Printed rigid boxes, MOQ 100</td><td><span class="chip bad">NOT FOUND</span></td><td>No company under this name.</td></tr>
+<tr><td><a href="https://m.indiamart.com/thinkfair-hyderabad" target="_blank" rel="noopener">Thinkfair printPack</a> (Hyderabad)</td><td>Advent surprise boxes</td><td><span class="chip warn">PARTLY</span></td><td>Real. Magnetic rigid box with partitions ₹220/pc, gift box ₹250/pc. No advent product listed and no MOQ shown.</td></tr>
+<tr><td><a href="https://m.indiamart.com/citiprints/corporate-packaging.html" target="_blank" rel="noopener">Citi Prints</a> (Chennai)</td><td>Rigid compartment boxes</td><td><span class="chip warn">PARTLY</span></td><td>Real. Rigid boxes ₹35–218. 24- and 25-cavity rigid chocolate boxes at ₹120/pc, a good base for a 24-day calendar.</td></tr>
+<tr><td><a href="https://m.indiamart.com/caja-craft/" target="_blank" rel="noopener">Caja Craft</a> (IN)</td><td>Boxes with inserts, MOQ 100</td><td><span class="chip bad">WRONG</span></td><td>The only match is a 2025 listing for fruit and bottle boxes, with no inserts or advent products.</td></tr>
+</tbody></table></div>
+
+<h3>Better and additional packaging options</h3>
+<div class="tbl"><table>
+<thead><tr><th>Supplier / listing</th><th>Where</th><th>Box</th><th>MOQ</th><th>Price</th><th>Why it's useful</th></tr></thead>
+<tbody>
+<tr><td><a href="https://www.alibaba.com/product-introduction/Empty-Ramadan-Advent-Calendar-with-Drawers_1601251886695.html" target="_blank" rel="noopener">Empty Ramadan Advent Calendar with Drawers</a> (Alibaba)</td><td>CN</td><td>30-drawer rigid, Ramadan/Eid</td><td class="num">200</td><td class="num">$5.99 (200+), $3.99 (3k+)</td><td>Ramadan-specific with published price tiers. Custom logo needs 500, so put your branding on a sleeve.</td></tr>
+<tr><td><a href="https://www.alibaba.com/product-introduction/Custom-30-Activities-Ramadan-Advent-Calendar_62514519013.html" target="_blank" rel="noopener">Custom 30 Activities Ramadan Advent Calendar</a> (Alibaba)</td><td>CN</td><td>Paper 30-activity box</td><td class="num">200</td><td class="num">$6.99 → $3.69</td><td>Low entry MOQ. Price came from a snippet, so confirm it.</td></tr>
+<tr><td><a href="https://www.globalsources.com/Packaging-wrapping/Custom-Packaging-1223887512p.htm" target="_blank" rel="noopener">Empty 30-day Eid countdown box</a> (Global Sources)</td><td>CN</td><td>Cardboard countdown</td><td class="num">500</td><td class="num">$0.99 (500–999)</td><td>Cheapest Eid box found, with a 7–15 day lead time. Snippet only, so confirm it.</td></tr>
+<tr><td><a href="https://www.dnpackaging.com/advent-calendar-boxes/" target="_blank" rel="noopener">DN Packaging</a></td><td>UK-facing</td><td>Rigid drawer, 24-drawer, book-style, magnetic</td><td class="num">100</td><td>Quote</td><td>Dedicated advent-box maker with a low MOQ and clear specs. Expect higher prices.</td></tr>
+<tr><td><a href="https://luxopack-website.pages.dev/blog/ramadan-gift-box-wholesale" target="_blank" rel="noopener">LuxoPack</a></td><td>Shenzhen, CN</td><td>Rigid + EVA insert, gold foil</td><td class="num">100–300</td><td class="num">$2.50–5.50</td><td>DDP shipping to Gulf states. The site is a vendor blog on a free host, so check legitimacy before paying.</td></tr>
+<tr><td><a href="https://m.indiamart.com/insta-print-pack-private-limited" target="_blank" rel="noopener">Insta Print Pack</a></td><td>Rajkot, IN</td><td>"Advent printed calendar" category, cavity boxes</td><td>Ask</td><td class="num">from ₹15 (cavity box)</td><td>Cheapest Indian option with an advent category. Likely folding board, not rigid, so ask for samples.</td></tr>
+<tr><td><a href="https://m.indiamart.com/citiprints/corporate-packaging.html" target="_blank" rel="noopener">Citi Prints</a></td><td>Chennai, IN</td><td>24/25-cavity rigid box</td><td>Ask</td><td class="num">₹120</td><td>A short, cheap sea or air route to Malé. Ask for custom print and sleeve.</td></tr>
+<tr><td><a href="https://m.indiamart.com/thinkfair-hyderabad" target="_blank" rel="noopener">Thinkfair printPack</a></td><td>Hyderabad, IN</td><td>Magnetic rigid with partitions</td><td>Ask</td><td class="num">₹220</td><td>Closest match to the premium magnetic format.</td></tr>
+<tr><td><a href="https://www.progresspackaging.co.uk/?p=18549" target="_blank" rel="noopener">Progress Packaging</a></td><td>UK</td><td>Custom advent, rigid drawers</td><td class="num">250 digital</td><td>Quote</td><td>A price benchmark for quality, with worldwide delivery.</td></tr>
+<tr><td><a href="https://www.srilankabusiness.com/exporters-directory/company-profiles/elegance-by-design-international-pvt-ltd/" target="_blank" rel="noopener">Elegance by Design</a></td><td>Colombo, LK</td><td>Export luxury rigid boxes</td><td>Ask</td><td>Quote</td><td>Closest rigid-box maker to Malé. Not yet verified.</td></tr>
+<tr><td><a href="https://merchize.com/product/blind-box-advent-calendar-with-wood-charms/" target="_blank" rel="noopener">Merchize</a> (print on demand)</td><td>VN</td><td>Blind-box calendar</td><td class="num">1</td><td>Listed</td><td>For prototypes and photo samples only, not production.</td></tr>
+</tbody></table></div>
+<p class="note">INR prices are per piece from IndiaMART stock listings and convert to roughly $1.40 (₹120) and $2.50 (₹220). No supplier confirmed that it ships to the Maldives. No flat-pack advent box was confirmed, and flat-pack would cut freight sharply, so ask every supplier for a folding version. Malé printers checked (M7 Print, Print Lab) do print work but no boxes, though they could print your <b>themed sleeves</b> locally.</p>
+
+<h2 id="fillers">Fillers: price check and better options</h2>
+<div class="tbl"><table>
+<thead><tr><th>Item</th><th>Claimed</th><th>Found</th><th>Verdict</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Custom keychains</td><td class="num">$0.06–0.09</td><td class="num">$0.25–0.60 @ MOQ 100</td><td><span class="chip bad">TOO LOW</span></td><td><a href="https://www.made-in-china.com/products-search/hot-china-products/Key_Chain_Craft.html" target="_blank" rel="noopener">Made-in-China</a></td></tr>
+<tr><td>Mini notebooks</td><td class="num">$0.20–0.60</td><td class="num">$0.34–0.60 @ 100</td><td><span class="chip ok">OK</span></td><td><a href="https://www.alibaba.com/price-comparison/mini-spiral-notebooks-bulk" target="_blank" rel="noopener">Alibaba</a></td></tr>
+<tr><td>Tie + cufflink set</td><td class="num">$2.85–3.35</td><td class="num">$2.98–3.68 @ 20–100</td><td><span class="chip ok">OK</span></td><td><a href="https://www.globalsources.com/product/custom-cuff-link-set_1206949690f.htm" target="_blank" rel="noopener">Global Sources</a></td></tr>
+<tr><td>Plush keychains</td><td class="num">$0.35–0.55</td><td class="num">$0.80–4.60 at small MOQ</td><td><span class="chip bad">TOO LOW</span></td><td><a href="https://www.alibaba.com/product-introduction/Low-MOQ-Custom-Made-Small-Kpop_1600996656256.html" target="_blank" rel="noopener">Alibaba</a></td></tr>
+<tr><td>Mini puzzles</td><td class="num">$0.20–0.80</td><td class="num">Paper OK; acrylic/3D $0.65–1.56</td><td><span class="chip warn">MIXED</span></td><td><a href="https://www.alibaba.com/price-comparison/factory-puzzle" target="_blank" rel="noopener">Alibaba</a></td></tr>
+<tr><td>Mini photo frames</td><td class="num">$0.39–1.49</td><td class="num">$0.39–1.20 @ 50–200</td><td><span class="chip ok">OK</span></td><td><a href="https://www.alibaba.com/price-comparison/cheap-small-picture-frames-in-bulk" target="_blank" rel="noopener">Alibaba</a></td></tr>
+<tr><td>Scented candles</td><td class="num">$0.30–1.50</td><td class="num">$0.39–0.71</td><td><span class="chip ok">OK</span></td><td><a href="https://www.alibaba.com/showroom/candle.html" target="_blank" rel="noopener">Alibaba</a></td></tr>
+<tr><td>Couple bracelets</td><td class="num">$0.50–2.00</td><td class="num">$1.08–2.65</td><td><span class="chip warn">LOW END</span></td><td><a href="https://www.alibaba.com/discover/personalized-items-couples.html" target="_blank" rel="noopener">Alibaba</a></td></tr>
+<tr><td>Satin sleep masks</td><td class="num">$0.40–0.58</td><td class="num">$0.25–0.50 @ 50</td><td><span class="chip ok">OK</span></td><td><a href="https://www.globalsources.com/category/sleep-masks-for-sale-price_31879/" target="_blank" rel="noopener">Global Sources</a></td></tr>
+<tr><td>Massage oil</td><td class="num">$0.40–2.00</td><td class="num">$2.00–4.90 (60 ml+)</td><td><span class="chip bad">TOO LOW</span></td><td><a href="https://www.beautetrade.com/products/relaxing-body-massage-oil-for-spa/40418" target="_blank" rel="noopener">BeauteTrade</a></td></tr>
+<tr><td>Bath salts (finished)</td><td class="num">$0.30–0.80</td><td class="num">$2.55–3.25; bulk Epsom much cheaper</td><td><span class="chip bad">TOO LOW</span></td><td><a href="https://www.alibaba.com/price-comparison/epsom-salt-bulk-cheap" target="_blank" rel="noopener">Alibaba (bulk)</a></td></tr>
+<tr><td>Tasbih (beaded)</td><td class="num">$0.30–0.99</td><td class="num">$1.18–2.50; digital counter from $0.28</td><td><span class="chip bad">TOO LOW</span></td><td><a href="https://www.alibaba.com/discover/masbahas.html" target="_blank" rel="noopener">Alibaba</a></td></tr>
+<tr><td>Henna cones</td><td class="num">$0.10–0.25</td><td class="num">≈ $0.31 each (box of 12)</td><td><span class="chip warn">SLIGHTLY LOW</span></td><td>BeauteTrade. "Jenis International" was not found.</td></tr>
+<tr><td>Alcohol-free attar</td><td class="num">$0.50–2.00</td><td class="num">Oil $10–20/kg plus bottling</td><td><span class="chip warn">UNVERIFIED</span></td><td>Alibaba perfume-oil search</td></tr>
+<tr><td>Mini prayer mats</td><td class="num">$1.50–3.50</td><td class="num">$1.70–3.50</td><td><span class="chip ok">OK</span></td><td>Alibaba (Turkish gift set)</td></tr>
+<tr><td>Heart candy</td><td class="num">$0.05–0.15</td><td class="num">Well under $0.05 in bulk</td><td><span class="chip info">TOO HIGH</span></td><td>IndiaMART, ₹72–170/kg</td></tr>
+<tr><td>Heart pendants</td><td class="num">$0.50–2.00</td><td class="num">$0.60–1.89 @ 12</td><td><span class="chip ok">OK</span></td><td>Alibaba (Yiwu Zhenmeng)</td></tr>
+<tr><td>Mini artificial roses</td><td class="num">$0.10–0.40</td><td class="num">$0.17–1.50</td><td><span class="chip ok">OK</span></td><td><a href="https://www.alibaba.com/discover/flower-rose-single.html" target="_blank" rel="noopener">Alibaba</a></td></tr>
+<tr><td>Plush hearts</td><td class="num">$0.30–1.00</td><td class="num">No small plush heart found; larger plush $7.80+</td><td><span class="chip bad">TOO LOW</span></td><td>Alibaba</td></tr>
+</tbody></table></div>
+<p class="note">Not checked: stickers, premium pens, mini stationery sets, local photo prints, dates. Prices are FOB/EXW from search results and exclude freight and duty.</p>
+
+<h3>Cheaper or better fillers to add</h3>
+<div class="tbl"><table>
+<thead><tr><th>Filler</th><th>Themes</th><th>Unit price</th><th>MOQ</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Custom soft enamel pins</td><td>Graduation, birthday, anniversary</td><td class="num">$0.10–0.35</td><td class="num">10–50</td><td><a href="https://www.alibaba.com/price-comparison/custom-soft-enamel-pins" target="_blank" rel="noopener">Alibaba</a></td></tr>
+<tr><td>Acrylic keychains / charms</td><td>All (print the theme on them)</td><td class="num">≈ CN¥0.5 (~$0.07) @ 100</td><td class="num">100</td><td><a href="https://www.globalsources.com/category/acrylic-keychains-for-sale-price_35421/?pageNum=2" target="_blank" rel="noopener">Global Sources</a> / Yiwugo</td></tr>
+<tr><td>Graduation tassel charm</td><td>Graduation</td><td class="num">$0.48–0.49</td><td class="num">2</td><td><a href="https://sourcing.ship4wd.com/product/europe-and-the-united-states-hot-keychain-creative-graduation-season-gift-teacher-rainbow-wooden-tassel-pendant" target="_blank" rel="noopener">1688 mirror</a></td></tr>
+<tr><td>Ready-to-ship couple set (cross key + heart lock)</td><td>Anniversary, Valentine's</td><td class="num">$2.99–3.99/set</td><td class="num">2</td><td><a href="https://www.alibaba.com/product-introduction/Wholesale-cross-key-and-heart-lock_62012045560.html" target="_blank" rel="noopener">Alibaba</a></td></tr>
+<tr><td>Plain lip balm</td><td>Birthday, self-care</td><td class="num">$0.39</td><td class="num">12</td><td><a href="https://www.globalsources.com/category/lip-balm-for-sale-price_23504/" target="_blank" rel="noopener">Global Sources</a></td></tr>
+<tr><td>Empty mini perfume vials (2–10 ml)</td><td>Anniversary, Ramadan (fill with alcohol-free attar)</td><td class="num">$0.06–0.09</td><td class="num">100</td><td><a href="https://alibaba.com/showroom/mini-perfume-samples.html" target="_blank" rel="noopener">Alibaba</a></td></tr>
+<tr><td>Digital tasbih counter</td><td>Ramadan, kids</td><td class="num">from $0.28</td><td class="num">100</td><td>Alibaba electronics</td></tr>
+<tr><td>Bulk Epsom salt, bagged locally</td><td>Self-care, couples</td><td class="num">$0.10–0.20/kg</td><td class="num">1,000 kg</td><td><a href="https://www.alibaba.com/price-comparison/epsom-salt-bulk-cheap" target="_blank" rel="noopener">Alibaba</a>. Too much for a start, so ask a local wholesaler.</td></tr>
+<tr><td>Metal keychains (India)</td><td>All</td><td class="num">₹10–39</td><td class="num">100–1,000</td><td><a href="https://m.indiamart.com/impcat/metal-keychain-set.html" target="_blank" rel="noopener">IndiaMART</a></td></tr>
+</tbody></table></div>
+<div class="callout">
+<p><b>Sourcing tips.</b> For a first run, favour suppliers with MOQ 2–50 so you don't overbuy stock for each theme. Ask for packaging and logo MOQs up front, since they're often higher than the product MOQ. Faire (brand minimums from $100) and Yiwugo (high per-item MOQs) suit later restocks better than a 100-unit pilot.</p>
+</div>
+
+<h2 id="compliance">Maldives import rules</h2>
+<p class="note">customs.gov.mv, mira.gov.mv and the MFDA site blocked automated access, so these points come from secondary sources. Confirm them with Customs and the Ministry of Economic Development before the first shipment.</p>
+<div class="tbl"><table>
+<thead><tr><th>Topic</th><th>Finding</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>GST</td><td>General GST 8%. Tourism GST 17% from 1 Jul 2025, which doesn't apply to your retail goods. Add 8% on top of the original retail prices.</td><td><span class="chip ok">CONFIRMED</span></td></tr>
+<tr><td>Exchange rate</td><td>Official peg is MVR 15.42 per USD. The parallel market was about 19.70 (Jun 2025) and 20.20 (Aug 2025), and higher since. Budget at MVR 20–22 unless your bank sells USD at the official rate.</td><td><span class="chip warn">BUDGET 20–22</span></td></tr>
+<tr><td>Import duty</td><td>Rates vary by HS code (0–400% range). An old Act lists 25% on perfumery and cosmetics. Rates for boxes, toys, jewellery, chocolate and candles weren't confirmed. Look each one up in the Customs tariff.</td><td><span class="chip warn">CHECK HS CODES</span></td></tr>
+<tr><td>Prohibited</td><td>Pornographic material including sex toys, idols for worship, non-Islamic religious materials, narcotics, pigs.</td><td><span class="chip bad">DO NOT IMPORT</span></td></tr>
+<tr><td>Restricted</td><td>Alcohol and pork products need special approval. Customs confiscates even mini bottles. Treat perfume or attar containing alcohol as alcohol. Avoid gelatin sweets unless certified halal.</td><td><span class="chip bad">AVOID</span></td></tr>
+<tr><td>Food &amp; cosmetics</td><td>Regulated by the Maldives Food and Drug Authority (MFDA). Expect food import rules for chocolates, dates and candy. Cosmetic registration rules weren't found, so ask MFDA.</td><td><span class="chip warn">ASK MFDA</span></td></tr>
+<tr><td>Registration</td><td>Register the business (Business Registration Act 18/2014), register with Customs as an importer, and register for GST with MIRA. Sources conflict on whether an MED import permit is also needed for general goods.</td><td><span class="chip warn">CONFIRM</span></td></tr>
+</tbody></table></div>
+<div class="callout">
+<p><b>Spicy range, kept legal:</b> satin sleep masks, "relaxing" massage oil (no sexual claims, alcohol-free), bath salts, candles, couple bracelets, matching robes or loungewear, and non-explicit date-night, dare and love-coupon cards. Print the cards locally rather than importing them. Leave out sex toys, explicit cards and anything marketed as erotic.</p>
+</div>
+
+<h2 id="content">Calendar content: 12-day plans</h2>
+<p>Mix four kinds of compartment: a <b>gift</b>, a <b>treat</b>, a <b>message</b> and an <b>activity</b>. Messages and activities cost almost nothing but make the calendar feel personal, which is what lets you hold the price.</p>
+<div class="plans">
+<div class="plan"><h3>Graduation</h3><ol>
+<li>Congratulations card</li><li>Mini notebook</li><li>"Proud of you" note from family</li><li>Tassel charm keychain</li><li>Snack treat</li><li>QR: study-years playlist</li><li>Engraved pen</li><li>Memory prompt: best school moment</li><li>Scratch card (small prize)</li><li>Printed class photo</li><li>Coupon: celebration dinner</li><li>Reveal: main gift + handwritten letter</li></ol></div>
+<div class="plan"><h3>Birthday</h3><ol>
+<li>Mini candle</li><li>Sticker sheet</li><li>Riddle card</li><li>Plush or acrylic keychain</li><li>Chocolate</li><li>QR: voice notes from friends</li><li>Mini puzzle</li><li>Photo card</li><li>Coupon: you pick the film</li><li>Lip balm</li><li>"Year in review" memory card</li><li>Reveal: main gift + letter</li></ol></div>
+<div class="plan"><h3>Anniversary</h3><ol>
+<li>Love note</li><li>Couple bracelet</li><li>QR: "our songs" playlist</li><li>Photo from the first year</li><li>Candle</li><li>"Open when…" card</li><li>Chocolate</li><li>Coupon: breakfast in bed</li><li>Memory prompt: where we first met</li><li>Mini frame</li><li>Scratch card</li><li>Reveal: framed couple photo + letter</li></ol></div>
+<div class="plan"><h3>Spicy (non-explicit)</h3><ol>
+<li>Date-night card</li><li>Satin sleep mask</li><li>Coupon: back massage</li><li>QR: slow-dance playlist</li><li>Bath salts</li><li>"Truth or dare" card (mild)</li><li>Scented candle</li><li>10 compliments card</li><li>At-home date activity</li><li>Massage oil</li><li>Chocolate for two</li><li>Reveal: matching robes or loungewear</li></ol></div>
+<div class="plan"><h3>Valentine's</h3><ol>
+<li>Heart card</li><li>Heart candy (gelatin-free)</li><li>Mini rose</li><li>QR: love-song playlist</li><li>Heart pendant</li><li>Memory prompt</li><li>Coupon: I cook dinner</li><li>Small plush</li><li>Scratch card</li><li>"Why I love you" list</li><li>Chocolate</li><li>Reveal: jewellery + dinner plan</li></ol></div>
+<div class="plan"><h3>Kids' activity</h3><ol>
+<li>Stickers</li><li>Mini craft kit</li><li>Riddle</li><li>Colouring page</li><li>Mini puzzle</li><li>Treat</li><li>Kindness challenge</li><li>Bubbles</li><li>Story card</li><li>Play-dough</li><li>Treat</li><li>Reveal: small toy + certificate</li></ol></div>
+</div>
+
+<h3>Ramadan 30-day plan</h3>
+<p class="note">Ramadan 2027 is expected to start around <b>8 Feb 2027</b>, with Eid al-Fitr around <b>9–10 Mar 2027</b> (subject to Maldives moon sighting). Open pre-orders in early January.</p>
+<div class="tbl"><table>
+<thead><tr><th>Days</th><th>Family / adult</th><th>Kids</th></tr></thead>
+<tbody>
+<tr><td class="num">1–5</td><td>Dates pack, reflection card on intention</td><td>Digital tasbih counter, Ramadan sticker chart</td></tr>
+<tr><td class="num">6–10</td><td>Kindness challenge: share iftar with a neighbour</td><td>Good-deed stickers</td></tr>
+<tr><td class="num">11–15</td><td>Halal sweet, gratitude prompt card</td><td>Colouring pages</td></tr>
+<tr><td class="num">16–20</td><td>Reflection on patience, sadaqah coin envelope</td><td>Paper lantern craft</td></tr>
+<tr><td class="num">21–25</td><td>Last ten nights: charity challenge, family iftar coupon</td><td>Treat, mini puzzle</td></tr>
+<tr><td class="num">26–29</td><td>Reflection on forgiveness, alcohol-free attar sample</td><td>Eid card to decorate</td></tr>
+<tr><td class="num">30</td><td>Eid build-up: Eid card, mini gift, letter</td><td>Eid money envelope, small toy</td></tr>
+</tbody></table></div>
+
+<h3>Near-zero-cost content</h3>
+<ul>
+<li><b>QR to a voice or video message</b> recorded by the buyer and hosted on Google Drive. Free, and it makes each calendar unique.</li>
+<li><b>Playlist QR</b> (Spotify or YouTube) themed to the occasion.</li>
+<li><b>Scratch cards</b>: print the prize and cover it with scratch-off stickers.</li>
+<li><b>Coupon cards</b> ("one dinner", "you choose the film", "a day off chores").</li>
+<li><b>Riddle cards</b> with the answer on the back, or riddles that lead to the final reveal.</li>
+<li><b>Memory prompts</b> ("where was our first date?") answered together on the last day.</li>
+<li><b>Photo cards</b>: the customer sends photos on WhatsApp and you print them locally.</li>
+<li><b>A reveal letter template</b>, one page you personalise for each order.</li>
+</ul>
+
+<h2 id="themes">New themes for the Maldives market</h2>
+<div class="tbl"><table>
+<thead><tr><th>Theme</th><th>Buyer</th><th>Days</th><th>Fillers</th><th>Sell window</th></tr></thead>
+<tbody>
+<tr><td>Independence Day countdown</td><td>Families, corporate</td><td class="num">7</td><td>Flag pins, local keychains, national snack, postcard, stickers</td><td>Mid-Jun to 20 Jul (holiday 26 Jul)</td></tr>
+<tr><td>Eid al-Adha / Hajj</td><td>Families</td><td class="num">10</td><td>Dates, halal sweets, sadaqah cards, prayer-mat keychain, gift tags</td><td>Mid-Apr to early May (Eid ≈ 17 May 2027)</td></tr>
+<tr><td>Exam countdown</td><td>Parents of O/A-level students</td><td class="num">30</td><td>Pens, stress ball, snacks, "you've got this" cards, focus playlist QR</td><td>Before each exam series</td></tr>
+<tr><td>Hajj / Umrah send-off</td><td>Families of pilgrims</td><td class="num">12</td><td>Luggage tag, travel-size toiletries (alcohol-free), mini notebook, dua-theme cards</td><td>Weeks before Hajj, Umrah all year</td></tr>
+<tr><td>New baby / aqeeqah</td><td>New parents, grandparents</td><td class="num">12</td><td>Keepsake cards, photo cards, milestone stickers, tea for mum</td><td>Year-round</td></tr>
+<tr><td>Back to school</td><td>Parents of primary kids</td><td class="num">7</td><td>Stationery, stickers, lunchbox notes, pencil case</td><td>Before each school term</td></tr>
+<tr><td>Holiday countdown</td><td>Honeymooners, families travelling</td><td class="num">7</td><td>Reef-safe sunscreen sample, luggage tag, travel journal, playlist QR</td><td>Before school holidays</td></tr>
+<tr><td>"Open when" letters</td><td>Long-distance couples, students abroad</td><td class="num">12 / 24</td><td>Letters, tea sachets, photos, playlist QR</td><td>Year-round, and at university intakes</td></tr>
+<tr><td>Men's grooming</td><td>Partners gifting husbands</td><td class="num">12</td><td>Beard oil, comb, solid cologne (alcohol-free), soap, socks</td><td>June (Father's Day), birthdays</td></tr>
+<tr><td>Maldivian taste box</td><td>Tourists, expats, gifts abroad</td><td class="num">7</td><td>Local sweets and snacks from registered makers, recipe cards, a Dhivehi word a day</td><td>Dec–Apr tourist peak</td></tr>
+</tbody></table></div>
+
+<h2 id="year">2027 sales calendar</h2>
+<p class="note">Islamic dates depend on moon sighting, so recheck them a month ahead. Mother's and Father's Day aren't national holidays in the Maldives but are widely marketed.</p>
+<div class="months">
+<div class="month"><b>Jan</b><br>Ramadan pre-orders open. Exam-results gifting.</div>
+<div class="month"><b>Feb</b><br>Ramadan starts ≈ 8 Feb. Valentine's (14 Feb) and spicy range, launched late January.</div>
+<div class="month"><b>Mar</b><br>Eid al-Fitr ≈ 9–10 Mar: 7-day Eid countdown. UK Mothering Sunday 7 Mar.</div>
+<div class="month"><b>Apr</b><br>Eid al-Adha early orders. Anniversary and birthday push.</div>
+<div class="month"><b>May</b><br>Mother's Day (9 May, international). Hajj send-off. Eid al-Adha ≈ 17 May.</div>
+<div class="month"><b>Jun</b><br>Father's Day (20 Jun) and grooming range. Independence pre-orders.</div>
+<div class="month"><b>Jul</b><br>Independence Day countdown (26 Jul).</div>
+<div class="month"><b>Aug</b><br>Graduation and results season. Back to school.</div>
+<div class="month"><b>Sep</b><br>Birthday and anniversary range. "Open when" letters for students leaving.</div>
+<div class="month"><b>Oct</b><br>Exam countdowns. Holiday countdown.</div>
+<div class="month"><b>Nov</b><br>Victory Day (3 Nov) and Republic Day (11 Nov). Corporate year-end orders.</div>
+<div class="month"><b>Dec</b><br>Tourist-peak taste boxes, year-end gifting, Ramadan 2028 pre-orders.</div>
+</div>
+
+<h2 id="next">Next steps</h2>
+<ol>
+<li>Request quotes and samples from Citi Prints, Thinkfair, Insta Print Pack (India), DN Packaging, and the Alibaba Ramadan drawer listing. Ask each for a <b>flat-pack option</b> and a CIF price to Malé.</li>
+<li>Get a local printer in Malé to quote <b>themed sleeves</b> and cards for one universal box.</li>
+<li>Ask your bank what rate you'll actually pay for USD, then re-cost each edition using real quotes.</li>
+<li>Look up the HS code and duty for each filler category with Customs. Ask MFDA about chocolates, dates, oils and lip balm.</li>
+<li>Run a 50–100 unit pilot of 2–3 themes using low-MOQ fillers before committing MVR 126k.</li>
+</ol>
+
+<h2 id="refs">References</h2>
+<ol class="refs">
+<li>Original research: ChatGPT shared chat "Advent Calendar Supplier Research" — <a href="https://chatgpt.com/share/6b08527f-bfe0-83ec-a112-c04880f92be9" target="_blank" rel="noopener">chatgpt.com/share/6b08527f…</a></li>
+<li>US Trade.gov, Maldives import tariffs — <a href="https://www.trade.gov/country-commercial-guides/maldives-import-tariffs" target="_blank" rel="noopener">trade.gov</a></li>
+<li>US Trade.gov, Maldives trade barriers (prohibited and restricted goods) — <a href="https://www.trade.gov/country-commercial-guides/maldives-trade-barriers" target="_blank" rel="noopener">trade.gov</a></li>
+<li>MIRA, GST rates — <a href="https://www.mira.gov.mv/Gst.aspx" target="_blank" rel="noopener">mira.gov.mv</a></li>
+<li>Atoll Times on the parallel-market dollar rate — <a href="https://atolltimes.mv/post/business/16928" target="_blank" rel="noopener">atolltimes.mv</a></li>
+<li>WTO, Maldives import licensing notification — <a href="https://qr.wto.org/en/qrs/3083" target="_blank" rel="noopener">qr.wto.org</a></li>
+<li>Edition.mv, importer registration — <a href="https://edition.mv/lit/10107" target="_blank" rel="noopener">edition.mv</a></li>
+<li>Gov.mv, business registration service — <a href="https://one.gov.mv/services/64817591-0000-6922-9970-920750638f29" target="_blank" rel="noopener">one.gov.mv</a></li>
+<li>Gulf News, Ramadan 2027 expected dates — <a href="https://gulfnews.com/uae/ramadan/when-does-ramadan-2027-begin-everything-you-need-to-know-1.500630523" target="_blank" rel="noopener">gulfnews.com</a></li>
+<li>The National, Ramadan 2027 and Eid al-Fitr dates — <a href="https://www.thenationalnews.com/news/uae/2026/09/02/expected-ramadan-2027-start-date-and-eid-al-fitr-holiday-dates-in-uae/" target="_blank" rel="noopener">thenationalnews.com</a></li>
+<li>timeanddate, Maldives Eid al-Fitr — <a href="https://www.timeanddate.com/holidays/maldives/eid-al-fitr" target="_blank" rel="noopener">timeanddate.com</a>; Eid al-Adha — <a href="https://www.timeanddate.com/holidays/maldives/eid-al-adha" target="_blank" rel="noopener">timeanddate.com</a></li>
+<li>Office Holidays, Maldives Independence Day — <a href="https://www.officeholidays.com/holidays/maldives/maldives-independence-day" target="_blank" rel="noopener">officeholidays.com</a></li>
+<li>Ministry of Education, exam announcements — <a href="https://www.moe.gov.mv/en/news/298/ssc-and-cambridge-olevel-examinations-for-2025-have-begun" target="_blank" rel="noopener">moe.gov.mv</a></li>
+<li>Malé printers: M7 Print — <a href="https://corporatemaldives.com/?p=46467" target="_blank" rel="noopener">corporatemaldives.com</a>; Print Lab — <a href="https://corporatemaldives.com/?p=68771" target="_blank" rel="noopener">corporatemaldives.com</a></li>
+<li>Examples of selling calendars: <a href="https://www.islamicimpressions.co.uk/collections/children-1/products/ramadan-advent-calendar" target="_blank" rel="noopener">Islamic Impressions Ramadan calendar</a>; <a href="https://www.notonthehighstreet.com/ellieellie/product/couples-reusable-activity-advent-calendar" target="_blank" rel="noopener">reusable couples activity calendar (NOTHS)</a>; <a href="https://www.narcity.com/advent-calendars-for-couples-2023" target="_blank" rel="noopener">Narcity couples calendar roundup</a></li>
+<li>Supplier and filler listings are linked inline in the tables above.</li>
+</ol>
+<p class="note">Method: five research agents worked in parallel on China packaging, India and regional packaging, two filler groups, compliance, and content. Many marketplace pages blocked automated reading, so some prices come from search-result snippets. Listings marked "Ask" or "Quote" show no public price.</p>
+</div>
+
+</body>
+</html>
